@@ -73,7 +73,7 @@ export class UsersService {
 
   delete(id: number) {
     const removeedUser = this.findOne(id)
-    this.users = this.users.filter(user => user.id == id)
+    this.users = this.users.filter(user => user.id !== id)
     return removeedUser
   }
 
